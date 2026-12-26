@@ -1,7 +1,7 @@
 {
-  "versionCode": 1,
-  "versionName": "1.0.0",
-  "apkUrl": "https://github.com/laz-main/ListenPay/releases/download/v1.0.0/DaCHYS-1.0.0.apk",
-  "sha256": "46929b70f5d3c9bd73122e65d31718eb09107b197e7a4985290994aac110116c",
-  "notes": "New Release"
+  "versionCode": 2,
+  "versionName": "1.0.1",
+  "apkUrl": "https://github.com/laz-main/ListenPay/releases/download/v1.0.1/DaCHYS-1.0.1.apk",
+  "sha256": "a7e076ef25b1629ce71678650ffff59346f4f48f086725371d507e3bc40b4920",
+  "notes": "Some Bug Fix"
 }
